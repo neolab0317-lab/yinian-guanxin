@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yinian-guanxin-web-v9-1';
+const CACHE_NAME = 'yinian-guanxin-web-v9-2';
 const CORE_ASSETS = [
   './',
   './index.html',
